@@ -4,6 +4,11 @@ Plataforma de comercio electrónico personalizable, desarrollada en equipo para 
 
 Cada tienda permite administrar su identidad, catálogo, pedidos y configuración desde un panel. El comprador puede explorar productos, comprar y consultar sus pedidos. Las funciones opcionales incluyen cotizaciones, reseñas, blog y suscripciones.
 
+## Tiendas en producción
+
+- [Alan Zárate](https://alanzarate.com/)
+- [Taller Maché](https://mache.cl/)
+
 ## Equipo
 
 - Cristóbal Quezada
